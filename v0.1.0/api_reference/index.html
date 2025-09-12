@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>Models · RESTOllamaAPI.jl</title><meta name="title" content="Models · RESTOllamaAPI.jl"/><meta property="og:title" content="Models · RESTOllamaAPI.jl"/><meta property="twitter:title" content="Models · RESTOllamaAPI.jl"/><meta name="description" content="Documentation for RESTOllamaAPI.jl."/><meta property="og:description" content="Documentation for RESTOllamaAPI.jl."/><meta property="twitter:description" content="Documentation for RESTOllamaAPI.jl."/><meta property="og:url" content="https://imohag9.github.io/RESTOllamaAPI.jl/api_reference/"/><meta property="twitter:url" content="https://imohag9.github.io/RESTOllamaAPI.jl/api_reference/"/><link rel="canonical" href="https://imohag9.github.io/RESTOllamaAPI.jl/api_reference/"/><script data-outdated-warner src="../assets/warner.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/lato-font/3.0.0/css/lato-font.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/juliamono/0.050/juliamono.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/katex.min.css" rel="stylesheet" type="text/css"/><script>documenterBaseURL=".."</script><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" data-main="../assets/documenter.js"></script><script src="../search_index.js"></script><script src="../siteinfo.js"></script><script src="../../versions.js"></script><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/catppuccin-mocha.css" data-theme-name="catppuccin-mocha"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/catppuccin-macchiato.css" data-theme-name="catppuccin-macchiato"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/catppuccin-frappe.css" data-theme-name="catppuccin-frappe"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/catppuccin-latte.css" data-theme-name="catppuccin-latte"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/documenter-dark.css" data-theme-name="documenter-dark" data-theme-primary-dark/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/documenter-light.css" data-theme-name="documenter-light" data-theme-primary/><script src="../assets/themeswap.js"></script></head><body><div id="documenter"><nav class="docs-sidebar"><div class="docs-package-name"><span class="docs-autofit"><a href="../">RESTOllamaAPI.jl</a></span></div><button class="docs-search-query input is-rounded is-small is-clickable my-2 mx-auto py-1 px-2" id="documenter-search-query">Search docs (Ctrl + /)</button><ul class="docs-menu"><li><a class="tocitem" href="../">Home</a></li><li><a class="tocitem" href="../getting-started/">Getting Started</a></li><li><a class="tocitem" href="../client/">Client</a></li><li><a class="tocitem" href="../generation/">Generation</a></li><li><a class="tocitem" href="../chat/">Chat</a></li><li><a class="tocitem" href="../embedding/">Embedding</a></li><li class="is-active"><a class="tocitem" href>Models</a></li></ul><div class="docs-version-selector field has-addons"><div class="control"><span class="docs-label button is-static is-size-7">Version</span></div><div class="docs-selector control is-expanded"><div class="select is-fullwidth is-size-7"><select id="documenter-version-selector"></select></div></div></div></nav><div class="docs-main"><header class="docs-navbar"><a class="docs-sidebar-button docs-navbar-link fa-solid fa-bars is-hidden-desktop" id="documenter-sidebar-button" href="#"></a><nav class="breadcrumb"><ul class="is-hidden-mobile"><li class="is-active"><a href>Models</a></li></ul><ul class="is-hidden-tablet"><li class="is-active"><a href>Models</a></li></ul></nav><div class="docs-right"><a class="docs-navbar-link" href="https://github.com/imohag9/RESTOllamaAPI.jl" title="View the repository on GitHub"><span class="docs-icon fa-brands"></span><span class="docs-label is-hidden-touch">GitHub</span></a><a class="docs-navbar-link" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/main/docs/src/api_reference.md" title="Edit source on GitHub"><span class="docs-icon fa-solid"></span></a><a class="docs-settings-button docs-navbar-link fa-solid fa-gear" id="documenter-settings-button" href="#" title="Settings"></a><a class="docs-article-toggle-button fa-solid fa-chevron-up" id="documenter-article-toggle-button" href="javascript:;" title="Collapse all docstrings"></a></div></header><article class="content" id="documenter-page"><h1 id="Data-Models"><a class="docs-heading-anchor" href="#Data-Models">Data Models</a><a id="Data-Models-1"></a><a class="docs-heading-anchor-permalink" href="#Data-Models" title="Permalink"></a></h1><p>This section documents the key data models used throughout the RESTOllamaAPI.jl package.</p><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.ChatMessage" href="#RESTOllamaAPI.ChatMessage"><code>RESTOllamaAPI.ChatMessage</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>ChatMessage</p><pre><code class="nohighlight hljs">ChatMessage(;
+    role=nothing,
+    content=nothing,
+    images=nothing,
+    tool_calls=nothing,
+)
+
+- role::String : The role of the message
+- content::String : The content of the message
+- images::Vector{String} : A list of images to include in the message (for multimodal models such as llava)
+- tool_calls::Vector{Any} : A list of tools in JSON that the model wants to use</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_ChatMessage.jl#L3-L17">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.ChatRequest" href="#RESTOllamaAPI.ChatRequest"><code>RESTOllamaAPI.ChatRequest</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>ChatRequest</p><pre><code class="nohighlight hljs">ChatRequest(;
+    model=nothing,
+    messages=nothing,
+    tools=nothing,
+)
+
+- model::String : The model name
+- messages::Vector{ChatMessage} : The messages of the chat, this can be used to keep a chat memory
+- tools::Vector{Any} : List of tools in JSON for the model to use if supported</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_ChatRequest.jl#L3-L15">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.ChatResponse" href="#RESTOllamaAPI.ChatResponse"><code>RESTOllamaAPI.ChatResponse</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>ChatResponse</p><pre><code class="nohighlight hljs">ChatResponse(;
+    model=nothing,
+    created_at=nothing,
+    message=nothing,
+    done=nothing,
+    context=nothing,
+    total_duration=nothing,
+    load_duration=nothing,
+    prompt_eval_count=nothing,
+    prompt_eval_duration=nothing,
+    eval_count=nothing,
+    eval_duration=nothing,
+    done_reason=nothing,
+)
+
+- model::String : The model name
+- created_at::ZonedDateTime : The time the message was created
+- message::String : The response from the model
+- done::Bool : Whether the generation is done
+- context::Vector{Int64} : An encoding of the conversation used in this response, this can be sent in the next request to keep a conversational memory
+- total_duration::Int64 : Time spent generating the response in nanoseconds
+- load_duration::Int64 : Time spent in nanoseconds loading the model
+- prompt_eval_count::Int64 : Number of tokens in the prompt
+- prompt_eval_duration::Int64 : Time spent in nanoseconds evaluating the prompt
+- eval_count::Int64 : Number of tokens in the response
+- eval_duration::Int64 : Time in nanoseconds spent generating the response
+- done_reason::String : The reason the generation is done</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_ChatResponse.jl#L3-L33">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.EmbeddingRequest" href="#RESTOllamaAPI.EmbeddingRequest"><code>RESTOllamaAPI.EmbeddingRequest</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>EmbeddingRequest</p><pre><code class="nohighlight hljs">EmbeddingRequest(;
+    model=nothing,
+    prompt=nothing,
+    input=nothing,
+)
+
+- model::String : The model name
+- prompt::String : The prompt to generate embeddings for
+- input::Vector{String} : The input texts to generate embeddings for</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_EmbeddingRequest.jl#L3-L15">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.EmbeddingResponse" href="#RESTOllamaAPI.EmbeddingResponse"><code>RESTOllamaAPI.EmbeddingResponse</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>EmbeddingResponse</p><pre><code class="nohighlight hljs">EmbeddingResponse(;
+    embedding=nothing,
+)
+
+- embedding::Vector{Float32} : The generated embeddings</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_EmbeddingResponse.jl#L3-L11">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.GenRequest" href="#RESTOllamaAPI.GenRequest"><code>RESTOllamaAPI.GenRequest</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>GenRequest</p><pre><code class="nohighlight hljs">GenRequest(;
+    model=nothing,
+    prompt=nothing,
+    suffix=nothing,
+    images=nothing,
+    format=nothing,
+    options=nothing,
+    system=nothing,
+    template=nothing,
+    stream=nothing,
+    raw=nothing,
+    keep_alive=nothing,
+    context=nothing,
+)
+
+- model::String : The model name
+- prompt::String : The prompt to generate a response for
+- suffix::String : The text after the model response
+- images::Vector{String} : A list of base64-encoded images (for multimodal models such as llava)
+- format::String : The format to return a response in. Format can be json or a JSON schema
+- options::Any : Additional model parameters listed in the documentation for the Modelfile such as temperature
+- system::String : System message to (overrides what is defined in the Modelfile)
+- template::String : The prompt template to use (overrides what is defined in the Modelfile)
+- stream::Bool : If false the response will be returned as a single response object, rather than a stream of objects
+- raw::Bool : If true no formatting will be applied to the prompt. You may choose to use the raw parameter if you are specifying a full templated prompt in your request to the API
+- keep_alive::String : Controls how long the model will stay loaded into memory following the request
+- context::Vector{Int64} : The context parameter returned from a previous request to /generate, this can be used to keep a short conversational memory</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_GenRequest.jl#L3-L33">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.GenResponse" href="#RESTOllamaAPI.GenResponse"><code>RESTOllamaAPI.GenResponse</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>GenResponse</p><pre><code class="nohighlight hljs">GenResponse(;
+    model=nothing,
+    created_at=nothing,
+    response=nothing,
+    done=nothing,
+    context=nothing,
+    total_duration=nothing,
+    load_duration=nothing,
+    prompt_eval_count=nothing,
+    prompt_eval_duration=nothing,
+    eval_count=nothing,
+    eval_duration=nothing,
+    done_reason=nothing,
+)
+
+- model::String : The model name
+- created_at::ZonedDateTime : The time the response was created
+- response::String : The response from the model
+- done::Bool : Whether the generation is done
+- context::Vector{Int64} : An encoding of the conversation used in this response, this can be sent in the next request to keep a conversational memory
+- total_duration::Int64 : Time spent generating the response in nanoseconds
+- load_duration::Int64 : Time spent in nanoseconds loading the model
+- prompt_eval_count::Int64 : Number of tokens in the prompt
+- prompt_eval_duration::Int64 : Time spent in nanoseconds evaluating the prompt
+- eval_count::Int64 : Number of tokens in the response
+- eval_duration::Int64 : Time in nanoseconds spent generating the response
+- done_reason::String : The reason the generation is done</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_GenResponse.jl#L3-L33">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.ListModelsResponse" href="#RESTOllamaAPI.ListModelsResponse"><code>RESTOllamaAPI.ListModelsResponse</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>ListModelsResponse</p><pre><code class="nohighlight hljs">ListModelsResponse(;
+    models=nothing,
+)
+
+- models::Vector{ModelData}</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_ListModelsResponse.jl#L3-L11">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.ModelData" href="#RESTOllamaAPI.ModelData"><code>RESTOllamaAPI.ModelData</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>ModelData</p><pre><code class="nohighlight hljs">ModelData(;
+    name=nothing,
+    modified_at=nothing,
+    size=nothing,
+)
+
+- name::String : The name of the model
+- modified_at::ZonedDateTime : The time the model was last modified
+- size::Int64 : The size of the model in bytes</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_ModelData.jl#L3-L15">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.ModelInfoReq" href="#RESTOllamaAPI.ModelInfoReq"><code>RESTOllamaAPI.ModelInfoReq</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>showModelInformation_request</p><pre><code class="nohighlight hljs">ModelInfoReq(;
+    name=nothing,
+)
+
+- name::String : The name of the model</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_ModelInfoReq.jl#L3-L11">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.ModelInfoResponse" href="#RESTOllamaAPI.ModelInfoResponse"><code>RESTOllamaAPI.ModelInfoResponse</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>ModelInfoResponse</p><pre><code class="nohighlight hljs">ModelInfoResponse(;
+    license=nothing,
+    modelfile=nothing,
+    parameters=nothing,
+    template=nothing,
+    details=nothing,
+)
+
+- license::String : The license of the model
+- modelfile::String : The content of the Modelfile
+- parameters::String : The parameters of the model
+- template::String : The template of the model
+- details::Any : Additional details about the model</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_ModelInfoResponse.jl#L3-L19">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.VersionResponse" href="#RESTOllamaAPI.VersionResponse"><code>RESTOllamaAPI.VersionResponse</code></a> — <span class="docstring-category">Type</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>VersionResponse</p><pre><code class="nohighlight hljs">VersionResponse(;
+    version=nothing,
+)
+
+- version::String : The version of Ollama</code></pre></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/models/model_VersionResponse.jl#L3-L11">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.generate_chat_completion-Tuple{OllamaClient, ChatRequest}" href="#RESTOllamaAPI.generate_chat_completion-Tuple{OllamaClient, ChatRequest}"><code>RESTOllamaAPI.generate_chat_completion</code></a> — <span class="docstring-category">Method</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>Generate a chat completion</p><p>Params:</p><ul><li>chat_request::ChatRequest (required)</li></ul><p>Return: ChatResponse, OpenAPI.Clients.ApiResponse</p></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/apis/api.jl#L16-L23">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.generate_completion-Tuple{OllamaClient, GenRequest}" href="#RESTOllamaAPI.generate_completion-Tuple{OllamaClient, GenRequest}"><code>RESTOllamaAPI.generate_completion</code></a> — <span class="docstring-category">Method</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>Generate a completion</p><p>Params:</p><ul><li>gen_request::GenRequest (required)</li></ul><p>Return: GenResponse, OpenAPI.Clients.ApiResponse</p></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/apis/api.jl#L71-L78">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.generate_embeddings-Tuple{OllamaClient, EmbeddingRequest}" href="#RESTOllamaAPI.generate_embeddings-Tuple{OllamaClient, EmbeddingRequest}"><code>RESTOllamaAPI.generate_embeddings</code></a> — <span class="docstring-category">Method</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>Generate Embeddings</p><p>Params:</p><ul><li>embedding_request::EmbeddingRequest (required)</li></ul><p>Return: EmbeddingResponse, OpenAPI.Clients.ApiResponse</p></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/apis/api.jl#L111-L118">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.get_version-Tuple{OllamaClient}" href="#RESTOllamaAPI.get_version-Tuple{OllamaClient}"><code>RESTOllamaAPI.get_version</code></a> — <span class="docstring-category">Method</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>Version</p><p>Params:</p><p>Return: VersionResponse, OpenAPI.Clients.ApiResponse</p></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/apis/api.jl#L150-L156">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.list_local_models-Tuple{OllamaClient}" href="#RESTOllamaAPI.list_local_models-Tuple{OllamaClient}"><code>RESTOllamaAPI.list_local_models</code></a> — <span class="docstring-category">Method</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>List Local Models</p><p>Params:</p><p>Return: ListModelsResponse, OpenAPI.Clients.ApiResponse</p></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/apis/api.jl#L189-L195">source</a></section></article><article class="docstring"><header><a class="docstring-article-toggle-button fa-solid fa-chevron-down" href="javascript:;" title="Collapse docstring"></a><a class="docstring-binding" id="RESTOllamaAPI.show_model_information-Tuple{OllamaClient, ModelInfoReq}" href="#RESTOllamaAPI.show_model_information-Tuple{OllamaClient, ModelInfoReq}"><code>RESTOllamaAPI.show_model_information</code></a> — <span class="docstring-category">Method</span><span class="is-flex-grow-1 docstring-article-toggle-button" title="Collapse docstring"></span></header><section><div><p>Show Model Information</p><p>Params:</p><ul><li>show<em>model</em>information_request::ModelInfoReq (required)</li></ul><p>Return: ModelInfoResponse, OpenAPI.Clients.ApiResponse</p></div><a class="docs-sourcelink" target="_blank" href="https://github.com/imohag9/RESTOllamaAPI.jl/blob/908bffc9bcf31a12bcc08f631f5565265beb1a62/src/apis/api.jl#L228-L235">source</a></section></article></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="../embedding/">« Embedding</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.14.1 on <span class="colophon-date" title="Friday 12 September 2025 14:20">Friday 12 September 2025</span>. Using Julia version 1.11.6.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
